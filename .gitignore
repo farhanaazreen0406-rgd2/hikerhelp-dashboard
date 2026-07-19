@@ -1,0 +1,25 @@
+# Laravel
+/vendor/
+/storage/
+/bootstrap/cache/
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# Composer
+composer.phar
+composer.lock
+
+# IDE
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+
+# Node
+/node_modules/
+/package-lock.json
